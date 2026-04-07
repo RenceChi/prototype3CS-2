@@ -1,4 +1,4 @@
-#Prototype Design Pattern
+## Prototype Design Pattern
 
 ## 📖 Overview
 This project demonstrates the **Prototype Design Pattern** using a Farm Animal simulation. The pattern is implemented with an `AnimalRegistry` to manage and clone standard prototype instances of various farm animals.
@@ -17,5 +17,6 @@ Furthermore, when a player buys a "standard" animal from the store, we want to i
 
 **The Objective:** We need a flexible, efficient system to create new animal instances by copying pre-configured templates rather than building them from the ground up every single time.
 
-##UML Class Diagram
+## UML Class Diagram
+
 <img width="654" height="327" alt="image" src="https://github.com/user-attachments/assets/24bc462d-c243-428f-9996-d551ad335387" />
