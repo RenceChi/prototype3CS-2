@@ -43,7 +43,7 @@ public class Sheep implements Animal{
     public String getType() {
         return "Sheep";
     }
-    public Sheep clone() {
+    public Animal clone() {
         Sheep clonedSheep = new Sheep();
         clonedSheep.setLegs(this.legs);
         clonedSheep.setSound(this.sound);
